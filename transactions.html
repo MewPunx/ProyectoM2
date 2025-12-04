@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Wallet - Últimos Movimientos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet"
+            href="CSS/styles.css">
+    </head>
+    <body>
+    <div class="container" id="transactionsPage">
+        <h2>Últimos Movimientos</h2>
+
+        <!-- Filtro por tipo de transacción -->
+        <form id="filtroForm" class="mb-3">
+        <label for="filtroTipo" class="form-label">Filtrar por tipo:</label>
+        <select id="filtroTipo" class="form-control">
+            <option value="todos">Todos</option>
+            <option value="compra">Compra</option>
+            <option value="deposito">Depósito</option>
+            <option value="transferencia">Transferencia recibida</option>
+        </select>
+        </form>
+
+        <!-- Lista dinámica de movimientos (la llena script.js con jQuery) -->
+        <ul id="listaMovimientos" class="list-group"></ul>
+
+        <a href="menu.html" class="btn btn-secondary mt-3">
+        Volver al Menú Principal
+        </a>
+    </div>
+
+    <!-- jQuery + tu script -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+</html>

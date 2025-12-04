@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Wallet - Depositar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet"
+            href="CSS/styles.css">
+    </head>
+    <body>
+    <div class="container">
+        <h2>Depositar</h2>
+
+        <!-- Saldo actual leído desde localStorage por script.js -->
+        <p>Saldo actual: <strong id="saldoDeposito">$0,00</strong></p>
+
+        <form id="depositForm">
+        <div class="form-group">
+            <label for="montoDeposito">Monto a depositar:</label>
+            <input type="number"
+                class="form-control"
+                id="montoDeposito"
+                placeholder="Ingresa el monto">
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            Realizar depósito
+        </button>
+        </form>
+
+        <!-- Leyenda con el monto depositado -->
+        <p class="mt-2" id="leyendaDeposito"></p>
+
+        <!-- Alerta de Bootstrap para mostrar éxito/error -->
+        <div id="alert-deposito" class="mt-3"></div>
+
+        <a href="menu.html" class="btn btn-secondary mt-3">
+        Volver al Menú Principal
+        </a>
+    </div>
+
+    <!-- jQuery + script principal -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+</html>

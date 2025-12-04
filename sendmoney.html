@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Wallet - Enviar Dinero</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS (puedes usar esta versión como en la pauta) -->
+    <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet"
+            href="CSS/styles.css">
+    </head>
+    <body>
+    <div class="container" id="sendMoneyPage">
+        <h2>Enviar Dinero</h2>
+
+        <!-- Buscar en agenda -->
+        <form id="searchForm" class="mb-3">
+        <div class="form-group">
+            <label for="searchContact">Buscar en la agenda de transferencias:</label>
+            <input type="text"
+                class="form-control"
+                id="searchContact"
+                placeholder="Buscar por nombre o alias">
+        </div>
+        <button type="submit" class="btn btn-primary">Buscar</button>
+        </form>
+
+        <!-- Botón para mostrar formulario de nuevo contacto -->
+        <button type="button"
+                id="btnMostrarFormulario"
+                class="btn btn-secondary mb-3">
+        Agregar nuevo contacto
+        </button>
+
+        <!-- Formulario emergente para nuevo contacto -->
+        <div id="nuevoContactoForm"
+            class="border rounded p-3 mb-3"
+            style="display: none;">
+        <h5>Nuevo contacto</h5>
+
+        <div class="form-group">
+            <label for="nombreContacto">Nombre y apellido</label>
+            <input type="text" id="nombreContacto" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label for="cbuContacto">Número de CBU</label>
+            <input type="text" id="cbuContacto" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label for="aliasContacto">Alias</label>
+            <input type="text" id="aliasContacto" class="form-control">
+        </div>
+
+        <div class="form-group">
+            <label for="bancoContacto">Nombre del Banco</label>
+            <input type="text" id="bancoContacto" class="form-control">
+        </div>
+
+        <button type="button" id="btnGuardarContacto" class="btn btn-success">
+            Guardar contacto
+        </button>
+        <button type="button" id="btnCancelarContacto" class="btn btn-outline-secondary">
+            Cancelar
+        </button>
+        </div>
+
+        <!-- Lista de contactos -->
+        <h3>Contactos</h3>
+        <ul id="contactList" class="list-group mb-3">
+        <!-- Los contactos iniciales los genera app.js con jQuery -->
+        </ul>
+
+        <!-- Monto y botón enviar -->
+        <div class="form-group">
+        <label for="montoEnvio">Monto a enviar</label>
+        <input type="number"
+                id="montoEnvio"
+                class="form-control"
+                placeholder="Ingresa el monto">
+        </div>
+
+        <button type="button"
+                id="btnEnviarDinero"
+                class="btn btn-primary mb-3"
+                style="display: none;">
+        Enviar dinero
+        </button>
+
+        <!-- Contenedor para alertas (Bootstrap) -->
+        <div id="alert-send" class="mt-2"></div>
+
+        <a href="menu.html" class="btn btn-secondary mt-3">
+        Volver al Menú Principal
+        </a>
+    </div>
+
+    <!-- jQuery + tu script -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+</html>

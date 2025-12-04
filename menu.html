@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Wallet - Menú Principal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+    <link rel="stylesheet"
+            href="CSS/styles.css">
+    </head>
+    <body>
+    <div class="container" id="menuPage">
+        <h2 class="text-center mb-4">Menú Principal</h2>
+
+        <div class="form-group">
+        <label>Dinero en cuenta:</label>
+        <!-- script.js actualiza este valor leyendo desde localStorage -->
+        <h3 id="saldoMenu">$0,00</h3>
+        </div>
+
+        <button type="button"
+                id="btnDepositar"
+                class="btn btn-primary my-2 mr-1">
+        Depositar
+        </button>
+
+        <button type="button"
+                id="btnEnviar"
+                class="btn btn-primary my-2">
+        Enviar Dinero
+        </button>
+
+        <button type="button"
+                id="btnMovimientos"
+                class="btn btn-primary my-2">
+        Últimos Movimientos
+        </button>
+    </div>
+
+    <!-- jQuery + script principal -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="JS/script.js"></script>
+</body>
+</html>
